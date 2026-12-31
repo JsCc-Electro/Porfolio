@@ -1,4 +1,4 @@
-## AI Integration Engineer | Automation & Tech Lead
+## About Me
 Electronic Engineer specialized in **AI Integration, process automation, and Python software development**. Proven experience designing and deploying production AI systems—combining LLM APIs (Gemini), local models (Ollama), government API integrations (SECOP II), and predictive analytics—on top of real-world network infrastructure and cybersecurity standards. Focused on turning manual administrative workflows into modular, scalable, and auditable digital platforms for public and private sectors.
 
 ## Technical skills and interests
@@ -11,7 +11,7 @@ Electronic Engineer specialized in **AI Integration, process automation, and Pyt
 - **Soft Skills:** Technical Leadership, Complex Problem Solving, Strategic Decision-Making, Bilingual Communication (Spanish/English), Self-learning, Adaptability.
 
 ## Education & Certifications
-- **Electronic Engineer** — University of Quindío (Feb. 2019 - Sep. 2024 | Professional License No. EC206-179481).
+- **Electronic Engineer** — University of Quindío (Feb. 2019 - Sep. 2024, Professional License No. EC206-179481).
 - **AI Bootcamp: Inteligencia Artificial Nivel Básico (159 hours)** — MinTIC & UT IU Training (December 2025).
 - **Diploma: AI Tools for the Public Sector (80 hours)** — MinTIC & Universidad de Cartagena (November 2025).
 - **Cybersecurity, AI & Data Science Certifications** — Cisco Networking Academy: *Introduction to Cybersecurity*, *Introduction to Modern AI*, and *Introduction to Data Science* (Feb. - Mar. 2026).
