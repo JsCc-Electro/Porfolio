@@ -230,3 +230,80 @@ strong {
     box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
     text-decoration: none;
 }
+/* Scroll suave para navegación */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Botón de CV en el encabezado */
+.header-actions {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.btn i {
+    margin-right: 6px;
+}
+
+/* Mejor separación visual entre bloques de proyectos y experiencia */
+main > section p > strong:only-child {
+    display: inline-block;
+    margin-top: 0.8rem;
+    font-size: 1.05rem;
+    color: var(--primary-color);
+}
+
+/* Ajustes Responsive para móviles */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 1rem 0.75rem;
+    }
+
+    header {
+        padding: 1.75rem 1.25rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .profile-img {
+        width: 115px;
+        height: 115px;
+    }
+
+    .site-title {
+        font-size: 1.85rem;
+    }
+
+    .site-subtitle {
+        font-size: 1rem;
+    }
+
+    main > section {
+        padding: 1.5rem 1.25rem;
+        margin-bottom: 1.25rem;
+    }
+
+    h2 {
+        font-size: 1.45rem;
+    }
+}
+
+/* Limpieza al imprimir o exportar a PDF */
+@media print {
+    #particles-js {
+        display: none !important;
+    }
+
+    .portfolio-section {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    header, main > section {
+        box-shadow: none !important;
+        border: 1px solid #E2E8F0 !important;
+        break-inside: avoid;
+    }
+}
