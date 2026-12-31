@@ -75,14 +75,13 @@
                 const observer = new IntersectionObserver(entries => {
                     entries.forEach(entry => {
                     if (entry.isIntersecting) {
-                            entry.target.classList.add('revealed');
                             observer.unobserve(entry.target);
                         } else {
                             entry.target.classList.remove('revealed')
                         }
                     });
                 }, {
-                threshold: 0.15,
+                threshold: 0.05,
                 });
             observer.observe(section);
         });
