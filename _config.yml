@@ -1,7 +1,7 @@
-title: Joshua S. Cárdenas C. | Tech Lead & AI Engineer
+title: Joshua S. Cárdenas C. | AI Integration Engineer & Tech Lead
 logo: /assets/img/head_shot_circle.jpg
-description: Electronics Engineer transitioning into advanced Software Engineering, Artificial Intelligence, and Data Science.
-show_downloads: false # Lo puse en false porque añadí un botón más bonito en el HTML arriba. Si quieres el default, ponlo en true.
+description: Electronic Engineer specialized in AI Integration, LLM APIs, process automation, and Python software development.
+show_downloads: false
 theme: jekyll-theme-minimal
 github:
   is_project_page: false
