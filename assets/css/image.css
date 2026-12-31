@@ -1,44 +1,38 @@
-/* Estilos para el contenedor de la galería de imágenes */
+/* Estilos para el contenedor de la galería de imágenes / infografías */
 .image-gallery-container {
   display: flex;
-  justify-content: space-around;  /* Distribute items evenly */
-  align-items: flex-start;       /* Align items to the top */
-  margin-bottom: 20px;
-  gap: 10px;                     /* Space between items */
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 15px 0 20px;
+  gap: 15px;
 }
 
-/* Estilos para cada elemento de la galería */
+/* Cada elemento ocupa el ancho disponible para máxima legibilidad */
 .image-gallery-item {
-    width: 60%;                    /* Each item takes up 30% */
-    display: flex;               /* Center image if it's shorter */
-    justify-content: center;       /* Horizontal centering */
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
-/* Estilos para las imágenes dentro de la galería */
+/* Imágenes completas sin recorte */
 .image-gallery-item img {
-  max-width: 100%;                /* Never exceed container width */
-  max-height: 200px;              /* Limit image height */
-  border-radius: 8px;             /* Rounded corners */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
-  object-fit: cover;              /* Crop to fit */
-  /* Optional: Add transition for smooth resizing */
-  transition: all 0.3s ease;
+  max-width: 100%;
+  height: auto;
+  max-height: 650px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  object-fit: contain;
+  transition: transform 0.25s ease;
 }
 
-/* Ajustes para pantallas más pequeñas (Responsive) */
+.image-gallery-item img:hover {
+  transform: scale(1.01);
+}
+
 @media screen and (max-width: 768px) {
-  .image-gallery-container {
-    flex-direction: column;          /* Stack items vertically */
-  }
-
-  .image-gallery-item {
-    width: 100%;                    /* Take up full width on small screens */
-    display: flex;                 /* Center image */
-    justify-content: center;         /* Horizontal centering */
-  }
-
   .image-gallery-item img {
-    width: 80%;                     /* Image takes up 80% */
-    max-width: none;                /* Remove max-width */
+    max-height: none;
   }
 }
